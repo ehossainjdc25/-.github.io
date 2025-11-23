@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Islamic — ইসলাম আমার গৌরব</title>
+  <meta name="description" content="A simple, responsive Islamic website template with Quran, Hadith, articles, gallery and contact form." />
+
+  <!-- Google Fonts (Noto Serif Arabic + Inter) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Serif+Arabic:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#0b6e4f;
+      --muted:#6b7280;
+      --bg:#fbfbfb;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.6);
+      --max-width:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f8fafc, #fbfbfb);color:#0f172a;}
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-weight:700;font-size:20px}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:36px 0}
+    .hero-card{background:var(--card);padding:24px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .hero-title{font-size:28px;margin:0 0 8px 0;font-weight:700}
+    .hero-sub{color:var(--muted);margin:0}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    .quran{font-family:'Noto Serif Arabic', serif;text-align:center;padding:18px}
+    blockquote{margin:0;font-size:18px}
+    .meta{color:var(--muted);font-size:13px;margin-top:10px}
+
+    .posts{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:24px}
+    .post-item{padding:16px;border-radius:10px;border:1px solid rgba(15,23,42,0.04);background:linear-gradient(180deg,#fff,#fff)}
+    .post-item h3{margin:0 0 6px 0}
+
+    footer{margin-top:36px;padding:28px 0;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .posts{grid-template-columns:1fr}
+      nav a{display:none}
+      .hero{padding:18px 0}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      .logo{width:48px;height:48px}
+      .hero-title{font-size:22px}
+    }
+
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+    .muted{color:var(--muted)}
+
+    /* small UI helpers */
+    .center{display:flex;align-items:center;justify-content:center}
+    .chip{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef7f0;color:var(--accent);font-weight:600;font-size:13px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">ই</div>
+        <div>
+          <div style="font-weight:700">ইসলাম আমার গৌরব</div>
+          <div class="muted" style="font-size:13px">Faith • Knowledge • Peace</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#quran">Quran</a>
+        <a href="#hadith">Hadith</a>
+        <a href="#articles">Articles</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-card">
+        <h1 class="hero-title">Welcome — ইসলাম আমার গৌরব</h1>
+        <p class="hero-sub">A gentle, simple website template to share Quranic verses, authentic hadith, articles, and community updates. (কোরআন, হাদিস, আর্টিকেল ও কমিউনিটি নিউজ শেয়ার করার জন্য একটি সরল টেমপ্লেট)</p>
+        <p style="margin-top:12px"><a href="#quran" class="btn">Read Quran</a> <a href="#articles" style="margin-left:8px;text-decoration:none" class="muted">Latest articles ➜</a></p>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="card quran" id="quran">
+          <div style="font-size:14px;color:var(--muted);">Today's Verse (আজকের আয়াত)</div>
+          <blockquote>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            <p style="font-size:20px;margin-top:12px">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ</p>
+          </blockquote>
+          <div class="meta">— Surah Al-Hujurat (49:10) — "The believers are but brothers."</div>
+        </div>
+
+        <div class="card" id="hadith">
+          <div style="font-weight:700">Hadith of the Day (আজকের হাদিস)</div>
+          <p class="muted" style="margin-top:8px">"Whoever believes in Allah and the Last Day, let him speak good or remain silent." — Prophet Muhammad (صلى الله عليه وسلم)</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:12px">
+      <div class="grid">
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p class="muted">To spread the beauty of Islam through authentic knowledge, compassion and community services. (কুরআন ও সুন্নাহর আলো ছড়ানো এবং কমিউনিটির সেবা করা)</p>
+        </div>
+
+        <div class="card">
+          <h3>Newsletter</h3>
+          <p class="muted">Subscribe for weekly reminders, articles and event updates.</p>
+          <form onsubmit="subscribe(event)" style="margin-top:10px;display:flex;gap:8px">
+            <input id="email" placeholder="Your email" style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+          <div id="msg" class="muted" style="margin-top:8px;font-size:13px"></div>
+        </div>
+
+        <div class="card">
+          <h3>Gallery</h3>
+          <div class="gallery" style="margin-top:8px">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="mosque">
+            <img src="https://images.unsplash.com/photo-1542317854-3f9f9f3d1c3d?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="quran">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="prayer">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="articles" style="margin-top:24px">
+      <div class="posts">
+        <div>
+          <div class="post-item">
+            <h3>How to Start Reading Quran Regularly</h3>
+            <p class="muted">Small, consistent steps: set 10 minutes daily, choose an easy translation, join a study circle. (নিয়মিত কোরআন পড়া শুরু করার সহজ টিপস)</p>
+          </div>
+
+          <div class="post-item" style="margin-top:12px">
+            <h3>Importance of Brotherhood in Islam</h3>
+            <p class="muted">Lessons from the Prophet's life about unity and compassion. (ইসলামে ভাইচারা ও সহমর্মিতার গুরুত্ব)</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h4>Upcoming Events</h4>
+            <ul style="padding-left:16px;color:var(--muted)">
+              <li>Weekly Tafsir — Friday, 6:00 PM</li>
+              <li>Children's Story Hour — Saturday, 4:00 PM</li>
+              <li>Community Iftar — Coming Ramadan</li>
+            </ul>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Quick Links</h4>
+            <p style="margin:6px 0"><a href="#quran" class="muted">Quran</a></p>
+            <p style="margin:6px 0"><a href="#hadith" class="muted">Hadith</a></p>
+            <p style="margin:6px 0"><a href="#contact" class="muted">Contact</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:24px">
+      <div class="card">
+        <h3>Contact Us</h3>
+        <p class="muted">Have a question or a suggestion? Send us a message. (আপনার প্রশ্ন বা পরামর্শ পাঠান)</p>
+        <form onsubmit="sendMessage(event)" style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <input id="name" placeholder="Your Name" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+          <input id="phone" placeholder="Phone (optional)" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+          <input id="subject" placeholder="Subject" style="grid-column:1/3;padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+          <textarea id="message" placeholder="Message" style="grid-column:1/3;padding:10px;border-radius:8px;border:1px solid #e6e9ef;min-height:120px"></textarea>
+          <button class="btn" type="submit" style="grid-column:1/3">Send Message</button>
+        </form>
+        <div id="cmsg" class="muted" style="margin-top:8px;font-size:13px"></div>
+      </div>
+    </section>
+
+    <footer class="center">
+      <div style="max-width:980px;width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>ইসলাম আমার গৌরব</strong> — All rights reserved.</div>
+        <div class="muted">Designed with ♥ for the community</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function subscribe(e){
+      e.preventDefault();
+      var email = document.getElementById('email').value.trim();
+      var msg = document.getElementById('msg');
+      if(!email || !email.includes('@')){ msg.textContent = 'Please enter a valid email address.'; return }
+      msg.textContent = 'Thanks for subscribing — আপনি সাবস্ক্রাইব করেছেন!';
+      document.getElementById('email').value='';
+    }
+
+    function sendMessage(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var message = document.getElementById('message').value.trim();
+      var cmsg = document.getElementById('cmsg');
+      if(!name || !message){ cmsg.textContent = 'Please provide your name and a message.'; return }
+      cmsg.textContent = 'Thank you! Your message has been received.';
+      document.getElementById('name').value='';
+      document.getElementById('phone').value='';
+      document.getElementById('subject').value='';
+      document.getElementById('message').value='';
+    }
+  </script>
+</body>
+</html>
